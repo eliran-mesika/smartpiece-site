@@ -1,0 +1,25 @@
+# SmartPiece
+
+> SmartPiece is an in-development Godot-based educational pirate RPG from MesikaLabs. Players restore islands from the Fog of Forgetting by recovering Shards of Wisdom and answering learning challenges inside an original adventure world.
+
+## Key Pages
+
+- [SmartPiece home](https://smartpiece.mesikalabs.com/)
+- [Support](https://smartpiece.mesikalabs.com/support/)
+- [Privacy](https://smartpiece.mesikalabs.com/privacy/)
+- [Terms](https://smartpiece.mesikalabs.com/terms/)
+
+## Product Positioning
+
+- Current runtime: Godot 4.
+- Status: in development.
+- Unity and Phaser are legacy/reference surfaces, not current public runtime claims.
+- SmartPiece support: smartpiece@mesikalabs.com
+- Privacy: privacy@mesikalabs.com
+- Legal: legal@mesikalabs.com
+
+## Guardrails
+
+- Do not describe SmartPiece as publicly released unless the app repo and store state prove it.
+- Do not imply curriculum replacement, tutoring, or guaranteed learning outcomes.
+- Preserve the original SmartPiece canon and avoid direct imitation of existing pirate franchises.
