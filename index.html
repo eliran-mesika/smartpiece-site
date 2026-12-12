@@ -4,17 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" href="/assets/studio/anton.woff2" as="font" type="font/woff2" crossorigin />
+
     <link
       rel="preload"
-      href="/assets/studio/question3-en-mobile.avif"
-      imagesrcset="/assets/studio/question3-en-mobile.avif 732w, /assets/studio/question3-en.avif 872w"
-      imagesizes="(max-width:760px) 90vw, 54vw"
-      media="(max-width:760px)"
       as="image"
+      media="(max-width:760px)"
+      href="/assets/studio/crew/lyra.avif"
       fetchpriority="high"
     />
     <link rel="stylesheet" href="/assets/studio/studio.css" />
-    <link rel="stylesheet" href="/assets/studio/voyage.css" />
+    <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
+    <link rel="stylesheet" href="/assets/studio/cast.css" />
+    <link rel="stylesheet" href="/assets/studio/voyage.css?v=2" />
     <title>SmartPiece | Educational Pirate RPG</title>
     <meta
       name="description"
@@ -32,7 +33,10 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://smartpiece.mesikalabs.com/" />
-    <meta property="og:image" content="https://smartpiece.mesikalabs.com/assets/studio/question3-en.webp" />
+    <meta
+      property="og:image"
+      content="https://smartpiece.mesikalabs.com/assets/studio/crew/lyra-en-question3.webp"
+    />
     <meta property="og:image:alt" content="Lyra faces a division challenge" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/studio/smart.webp" type="image/webp" />
@@ -47,7 +51,7 @@
         "description": "Battle General Jumble with math, restore six islands and explore worked examples in the family logbook. Play SmartPiece in English or Hebrew on iPhone and iPad.",
         "inLanguage": ["en", "he"],
         "gamePlatform": "iOS",
-        "image": "https://smartpiece.mesikalabs.com/assets/studio/question3-en.webp",
+        "image": "https://smartpiece.mesikalabs.com/assets/studio/crew/lyra-en-question3.webp",
         "publisher": { "@id": "https://mesikalabs.com/#organization" },
         "installUrl": "https://apps.apple.com/app/id6786677545"
       }
@@ -89,94 +93,882 @@
       </div>
     </header>
     <main id="content">
-      <section class="voyage">
-        <div class="wrap deck">
-          <div class="copy">
-            <h1 dir="ltr" lang="en">Smart<span>Piece</span></h1>
-            <p class="pitch">
-              General Jumble stands between Lyra and the broken compass. Solve
-              <bdi class="equation">56 ÷ 8</bdi> to land her next hit.
-            </p>
-          </div>
-          <figure class="challenge">
-            <a class="screen" href="/assets/studio/question3-en.webp"
-              ><img
-                src="/assets/studio/question3-en.avif"
-                srcset="/assets/studio/question3-en-mobile.avif 732w, /assets/studio/question3-en.avif 872w"
-                sizes="(max-width:760px) 90vw, 54vw"
+      <section class="showcase" id="gameplay" aria-label="Choose your hero in SmartPiece">
+        <div
+          class="feature voyage"
+          data-name="Lyra"
+          data-hero="lyra"
+          data-clip="/assets/studio/crew/lyra-en.mp4"
+        >
+          <div class="wrap spread">
+            <div class="intro">
+              <p class="cast-name">Lyra</p>
+              <h1 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h1>
+              <p class="hook">Solve <bdi dir="ltr">96 ÷ 8</bdi>. <span>Fix the bridge.</span></p>
+            </div>
+            <picture class="portrait"
+              ><source media="(min-width:761px)" srcset="/assets/studio/crew/lyra-lg.avif" />
+              <img
+                width="360"
+                height="422"
                 fetchpriority="high"
-                width="1564"
-                height="720"
-                alt="Lyra faces General Jumble. Choose 8, 9, 7 or 6 for 56 divided by 8."
-            /></a>
-            <figcaption>
-              <span class="answer-row" aria-hidden="true">Choices <bdi dir="ltr">8 · 9 · 7 · 6</bdi></span>
-              <a href="/assets/studio/question3-en.webp">Full image</a>
-            </figcaption>
-          </figure>
-          <div class="download">
-            <p class="platform">iPhone &amp; iPad · English and Hebrew</p>
-            <div class="actions">
-              <a
-                class="cta"
-                data-store="ios"
-                aria-label="Download on the App Store"
-                href="https://apps.apple.com/app/id6786677545"
-                ><svg
-                  class=""
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  aria-hidden="true"
+                src="/assets/studio/crew/lyra.avif"
+                alt="Lyra"
+            /></picture>
+            <ol class="frames" aria-label="Three moments from the game">
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                  <img
+                    width="252"
+                    height="168"
+                    src="/assets/studio/crew/jumble.avif"
+                    alt="General Jumble blocks the crossing" /></picture
+                ><span><b aria-hidden="true">01</b>The duel</span>
+              </li>
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/lyra-turn-lg.avif" />
+                  <img
+                    width="252"
+                    height="179"
+                    src="/assets/studio/crew/lyra-turn.avif"
+                    alt="Lyra makes a move" /></picture
+                ><span><b aria-hidden="true">02</b><bdi dir="ltr">96 ÷ 8</bdi></span>
+              </li>
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                  <img
+                    width="252"
+                    height="125"
+                    src="/assets/studio/crew/bridge.avif"
+                    alt="A shard shines over the restored bridge" /></picture
+                ><span><b aria-hidden="true">03</b>Restored</span>
+              </li>
+            </ol>
+            <div class="conversion">
+              <p class="platform">iPhone &amp; iPad · English and Hebrew</p>
+              <div class="actions">
+                <a
+                  class="cta"
+                  data-store="ios"
+                  aria-label="Download on the App Store"
+                  href="https://apps.apple.com/app/id6786677545"
+                  ><svg
+                    class=""
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      stroke="none"
+                      fill="currentColor"
+                      d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+                    /></svg
+                  ><bdi>App Store</bdi></a
                 >
-                  <path
-                    stroke="none"
-                    fill="currentColor"
-                    d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
-                  /></svg
-                ><bdi>App Store</bdi></a
+              </div>
+              <a class="watch" data-demo href="/assets/studio/crew/lyra-en.mp4"
+                ><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M6 3v18l14-9Z" /></svg
+                >Watch gameplay · 8s</a
               >
             </div>
           </div>
         </div>
+        <template
+          ><div
+            class="feature voyage"
+            data-name="Calum"
+            data-hero="calum"
+            data-clip="/assets/studio/crew/calum-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Calum</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">20 ÷ 4</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/calum-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/calum.avif" alt="Calum"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/calum-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/calum-turn.avif"
+                      alt="Calum makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="Neri"
+            data-hero="neri"
+            data-clip="/assets/studio/crew/neri-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Neri</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">36 ÷ 6</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/neri-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/neri.avif" alt="Neri"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/neri-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/neri-turn.avif"
+                      alt="Neri makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="Ben Bard"
+            data-hero="ben_bard"
+            data-clip="/assets/studio/crew/ben_bard-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Ben Bard</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">36 ÷ 6</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/ben_bard-lg.avif" />
+                <img
+                  width="360"
+                  height="422"
+                  loading="lazy"
+                  src="/assets/studio/crew/ben_bard.avif"
+                  alt="Ben Bard"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/ben_bard-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/ben_bard-turn.avif"
+                      alt="Ben Bard makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="Oren"
+            data-hero="oren"
+            data-clip="/assets/studio/crew/oren-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Oren</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">36 ÷ 6</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/oren-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/oren.avif" alt="Oren"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/oren-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/oren-turn.avif"
+                      alt="Oren makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="MK-0"
+            data-hero="mk0"
+            data-clip="/assets/studio/crew/mk0-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">MK-0</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">20 ÷ 4</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/mk0-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/mk0.avif" alt="MK-0"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/mk0-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/mk0-turn.avif"
+                      alt="MK-0 makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="Tavi"
+            data-hero="tavi"
+            data-clip="/assets/studio/crew/tavi-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Tavi</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">36 ÷ 6</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/tavi-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/tavi.avif" alt="Tavi"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/tavi-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/tavi-turn.avif"
+                      alt="Tavi makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="Pip"
+            data-hero="pip"
+            data-clip="/assets/studio/crew/pip-en.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">Pip</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">Solve <bdi dir="ltr">36 ÷ 6</bdi>. <span>Fix the bridge.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/pip-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/pip.avif" alt="Pip"
+              /></picture>
+              <ol class="frames" aria-label="Three moments from the game">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="General Jumble blocks the crossing" /></picture
+                  ><span><b aria-hidden="true">01</b>The duel</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/pip-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/pip-turn.avif"
+                      alt="Pip makes a move" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="A shard shines over the restored bridge" /></picture
+                  ><span><b aria-hidden="true">03</b>Restored</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        >
+        <div class="wrap selector" hidden>
+          <div class="switcher">
+            <button type="button" data-step="-1" aria-label="Previous hero">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 5 7 7-7 7" />
+              </svg></button
+            ><span class="positions" aria-hidden="true"
+              ><i class="selected"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+            ><button type="button" data-step="1" aria-label="Next hero">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+          <span class="announcement" role="status" aria-atomic="true"></span>
+        </div>
       </section>
-      <div class="wrap band journal" id="screens">
-        <section>
-          <h2>The family logbook</h2>
-          <p class="solution"><bdi>56 ÷ 8 = 7</bdi></p>
-          <p>
-            After the battle, open the logbook together. Tap Details to check the answer by multiplying 8 by
-            7. That brings you back to 56.
-          </p>
-          <details>
-            <summary>See the worked example</summary>
-            <a class="screen" href="/assets/studio/details-en.webp"
-              ><img
-                src="/assets/studio/details-en.avif"
-                alt="The logbook checks division by multiplying 8 by 7 to get 56."
-                width="1564"
-                height="720"
-                loading="lazy"
-            /></a>
-          </details>
-        </section>
-        <figure>
-          <a class="screen" href="/assets/studio/family-en.webp"
+      <noscript
+        ><nav class="wrap clips" aria-label="Watch gameplay · 8s">
+          Watch gameplay · 8s <a href="/assets/studio/crew/lyra-en.mp4">Lyra</a>
+          <a href="/assets/studio/crew/calum-en.mp4">Calum</a>
+          <a href="/assets/studio/crew/neri-en.mp4">Neri</a>
+          <a href="/assets/studio/crew/ben_bard-en.mp4">Ben Bard</a>
+          <a href="/assets/studio/crew/oren-en.mp4">Oren</a> <a href="/assets/studio/crew/mk0-en.mp4">MK-0</a>
+          <a href="/assets/studio/crew/tavi-en.mp4">Tavi</a> <a href="/assets/studio/crew/pip-en.mp4">Pip</a>
+        </nav></noscript
+      >
+      <div id="screens">
+        <section class="wrap band exercise">
+          <div>
+            <h2>Your move with Lyra</h2>
+            <p>Share 96 beads equally among 8 bags. How many go in each bag?</p>
+            <p class="options"><bdi dir="ltr">8 · 12 · 11 · 13</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/lyra-en-question3.webp"
             ><img
-              src="/assets/studio/family-en.avif"
+              src="/assets/studio/crew/lyra-en-question3.avif"
+              alt="Lyra faces General Jumble. Open the full battle screen."
               loading="lazy"
               decoding="async"
               width="1564"
               height="720"
-              alt="The family logbook shows 56 divided by 8 equals 7."
           /></a>
-        </figure>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">96 ÷ 8 = 12</bdi></p>
+            <p>Check the answer together. Multiply 12 by 8 to get back to 96.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/lyra-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/lyra-en-details.avif"
+                  alt="The logbook explains why 96 ÷ 8 equals 12."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/lyra-en-family.webp"
+            ><img
+              src="/assets/studio/crew/lyra-en-family.avif"
+              alt="Lyra earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
       </div>
+      <template id="sample-calum"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Calum</h2>
+            <p>What is 20 ÷ 4?</p>
+            <p class="options"><bdi dir="ltr">16 · 6 · 4 · 5</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/calum-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/calum-en-question3.avif"
+              alt="Calum faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>Check the answer together. Multiply 5 by 4 to get back to 20.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/calum-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/calum-en-details.avif"
+                  alt="The logbook explains why 20 ÷ 4 equals 5."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/calum-en-family.webp"
+            ><img
+              src="/assets/studio/crew/calum-en-family.avif"
+              alt="Calum earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-neri"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Neri</h2>
+            <p>What is 36 ÷ 6?</p>
+            <p class="options"><bdi dir="ltr">5 · 8 · 7 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/neri-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/neri-en-question3.avif"
+              alt="Neri faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>Check the answer together. Multiply 6 by 6 to get back to 36.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/neri-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/neri-en-details.avif"
+                  alt="The logbook explains why 36 ÷ 6 equals 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/neri-en-family.webp"
+            ><img
+              src="/assets/studio/crew/neri-en-family.avif"
+              alt="Neri earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-ben_bard"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Ben Bard</h2>
+            <p>What is 36 ÷ 6?</p>
+            <p class="options"><bdi dir="ltr">8 · 5 · 6 · 7</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/ben_bard-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/ben_bard-en-question3.avif"
+              alt="Ben Bard faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>Check the answer together. Multiply 6 by 6 to get back to 36.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/ben_bard-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/ben_bard-en-details.avif"
+                  alt="The logbook explains why 36 ÷ 6 equals 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/ben_bard-en-family.webp"
+            ><img
+              src="/assets/studio/crew/ben_bard-en-family.avif"
+              alt="Ben Bard earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-oren"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Oren</h2>
+            <p>What is 36 ÷ 6?</p>
+            <p class="options"><bdi dir="ltr">6 · 7 · 8 · 5</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/oren-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/oren-en-question3.avif"
+              alt="Oren faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>Check the answer together. Multiply 6 by 6 to get back to 36.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/oren-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/oren-en-details.avif"
+                  alt="The logbook explains why 36 ÷ 6 equals 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/oren-en-family.webp"
+            ><img
+              src="/assets/studio/crew/oren-en-family.avif"
+              alt="Oren earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-mk0"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with MK-0</h2>
+            <p>What is 20 ÷ 4?</p>
+            <p class="options"><bdi dir="ltr">4 · 5 · 16 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/mk0-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/mk0-en-question3.avif"
+              alt="MK-0 faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>Check the answer together. Multiply 5 by 4 to get back to 20.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/mk0-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/mk0-en-details.avif"
+                  alt="The logbook explains why 20 ÷ 4 equals 5."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/mk0-en-family.webp"
+            ><img
+              src="/assets/studio/crew/mk0-en-family.avif"
+              alt="MK-0 earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-tavi"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Tavi</h2>
+            <p>What is 36 ÷ 6?</p>
+            <p class="options"><bdi dir="ltr">8 · 5 · 7 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/tavi-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/tavi-en-question3.avif"
+              alt="Tavi faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>Check the answer together. Multiply 6 by 6 to get back to 36.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/tavi-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/tavi-en-details.avif"
+                  alt="The logbook explains why 36 ÷ 6 equals 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/tavi-en-family.webp"
+            ><img
+              src="/assets/studio/crew/tavi-en-family.avif"
+              alt="Tavi earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-pip"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>Your move with Pip</h2>
+            <p>What is 36 ÷ 6?</p>
+            <p class="options"><bdi dir="ltr">7 · 5 · 8 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/pip-en-question3.webp"
+            ><img
+              src="/assets/studio/crew/pip-en-question3.avif"
+              alt="Pip faces General Jumble. Open the full battle screen."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>The family logbook</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>Check the answer together. Multiply 6 by 6 to get back to 36.</p>
+            <details>
+              <summary>See the worked example</summary>
+              <a class="screen" href="/assets/studio/crew/pip-en-details.webp"
+                ><img
+                  src="/assets/studio/crew/pip-en-details.avif"
+                  alt="The logbook explains why 36 ÷ 6 equals 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/pip-en-family.webp"
+            ><img
+              src="/assets/studio/crew/pip-en-family.avif"
+              alt="Pip earned three correct answers."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section
+      ></template>
       <section class="wrap band route">
         <div>
           <h2>Six islands under the fog</h2>
@@ -195,6 +987,12 @@
             alt="Map of the Sea of Curiosity at the start of the voyage"
         /></a>
       </section>
+      <dialog id="player" aria-labelledby="clip-title">
+        <form method="dialog"><strong id="clip-title">SmartPiece</strong><button>Close</button></form>
+        <video controls playsinline preload="none" aria-describedby="clip-info"></video>
+        <p id="clip-info">Solve the division problem to defeat General Jumble and restore the bridge.</p>
+        <a hidden data-fallback>Open the clip</a>
+      </dialog>
     </main>
     <footer class="wrap foot">
       <a class="brand" dir="ltr" href="https://mesikalabs.com/"
@@ -209,5 +1007,7 @@
         ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
       </nav>
     </footer>
+    <script defer src="/assets/studio/showcase.js"></script>
+    <script defer src="/assets/studio/cast.js"></script>
   </body>
 </html>

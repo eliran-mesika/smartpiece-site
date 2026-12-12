@@ -4,17 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" href="/assets/studio/anton.woff2" as="font" type="font/woff2" crossorigin />
+
     <link
       rel="preload"
-      href="/assets/studio/question3-he-mobile.avif"
-      imagesrcset="/assets/studio/question3-he-mobile.avif 732w, /assets/studio/question3-he.avif 872w"
-      imagesizes="(max-width:760px) 90vw, 54vw"
-      media="(max-width:760px)"
       as="image"
+      media="(max-width:760px)"
+      href="/assets/studio/crew/tavi.avif"
       fetchpriority="high"
     />
     <link rel="stylesheet" href="/assets/studio/studio.css" />
-    <link rel="stylesheet" href="/assets/studio/voyage.css" />
+    <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
+    <link rel="stylesheet" href="/assets/studio/cast.css" />
+    <link rel="stylesheet" href="/assets/studio/voyage.css?v=2" />
     <link rel="preload" href="/assets/studio/rubik-he.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/studio/rubik-body.woff2" as="font" type="font/woff2" crossorigin />
     <title>SmartPiece | הרפתקת למידה בים הסקרנות</title>
@@ -34,7 +35,10 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://smartpiece.mesikalabs.com/he/" />
-    <meta property="og:image" content="https://smartpiece.mesikalabs.com/assets/studio/question3-he.webp" />
+    <meta
+      property="og:image"
+      content="https://smartpiece.mesikalabs.com/assets/studio/crew/tavi-he-question3.webp"
+    />
     <meta property="og:image:alt" content="טאבי פותרת תרגיל חילוק בקרב" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/studio/smart.webp" type="image/webp" />
@@ -49,7 +53,7 @@
         "description": "בוחרים גיבור, פותרים תרגילים בקרבות ומשקמים שישה איים בים הסקרנות. בסוף הקרב חוזרים לפתרון ביומן המסע המשפחתי. משחק לאייפון ולאייפד בעברית ובאנגלית.",
         "inLanguage": ["en", "he"],
         "gamePlatform": "iOS",
-        "image": "https://smartpiece.mesikalabs.com/assets/studio/question3-he.webp",
+        "image": "https://smartpiece.mesikalabs.com/assets/studio/crew/tavi-he-question3.webp",
         "publisher": { "@id": "https://mesikalabs.com/#organization" },
         "installUrl": "https://apps.apple.com/il/app/smartpiece-learning/id6786677545"
       }
@@ -91,94 +95,883 @@
       </div>
     </header>
     <main id="content">
-      <section class="voyage">
-        <div class="wrap deck">
-          <div class="copy">
-            <h1 dir="ltr" lang="en">Smart<span>Piece</span></h1>
-            <p class="pitch">
-              גנרל ג׳אמבל חוסם את הדרך למצפן השבור. כמה זה <bdi class="equation">20 ÷ 4</bdi>? פתרו את התרגיל
-              כדי שטאבי תוכל לתקוף.
-            </p>
-          </div>
-          <figure class="challenge">
-            <a class="screen" href="/assets/studio/question3-he.webp"
-              ><img
-                src="/assets/studio/question3-he.avif"
-                srcset="/assets/studio/question3-he-mobile.avif 732w, /assets/studio/question3-he.avif 872w"
-                sizes="(max-width:760px) 90vw, 54vw"
+      <section class="showcase" id="gameplay" aria-label="בחירת דמות במשחק SmartPiece">
+        <div
+          class="feature voyage"
+          data-name="תבי"
+          data-hero="tavi"
+          data-clip="/assets/studio/crew/tavi-he.mp4"
+        >
+          <div class="wrap spread">
+            <div class="intro">
+              <p class="cast-name">תבי</p>
+              <h1 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h1>
+              <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
+            </div>
+            <picture class="portrait"
+              ><source media="(min-width:761px)" srcset="/assets/studio/crew/tavi-lg.avif" />
+              <img
+                width="360"
+                height="422"
                 fetchpriority="high"
-                width="1564"
-                height="720"
-                alt="טאבי מול גנרל ג׳אמבל. כמה זה 20 חלקי 4? האפשרויות הן 6, 4, 5 ו־16."
-            /></a>
-            <figcaption>
-              <span class="answer-row" aria-hidden="true">אפשרויות <bdi dir="ltr">6 · 4 · 5 · 16</bdi></span>
-              <a href="/assets/studio/question3-he.webp">תמונה מלאה</a>
-            </figcaption>
-          </figure>
-          <div class="download">
-            <p class="platform">אייפון ואייפד · עברית ואנגלית</p>
-            <div class="actions">
-              <a
-                class="cta"
-                data-store="ios"
-                aria-label="הורדה מה־App Store"
-                href="https://apps.apple.com/il/app/smartpiece-learning/id6786677545"
-                ><svg
-                  class=""
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  aria-hidden="true"
+                src="/assets/studio/crew/tavi.avif"
+                alt="תבי"
+            /></picture>
+            <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                  <img
+                    width="252"
+                    height="168"
+                    src="/assets/studio/crew/jumble.avif"
+                    alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                ><span><b aria-hidden="true">01</b>דו־קרב</span>
+              </li>
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/tavi-turn-lg.avif" />
+                  <img
+                    width="252"
+                    height="179"
+                    src="/assets/studio/crew/tavi-turn.avif"
+                    alt="תבי בפעולה" /></picture
+                ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+              </li>
+              <li>
+                <picture class="still"
+                  ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                  <img
+                    width="252"
+                    height="125"
+                    src="/assets/studio/crew/bridge.avif"
+                    alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+              </li>
+            </ol>
+            <div class="conversion">
+              <p class="platform">אייפון ואייפד · עברית ואנגלית</p>
+              <div class="actions">
+                <a
+                  class="cta"
+                  data-store="ios"
+                  aria-label="הורדה מה־App Store"
+                  href="https://apps.apple.com/il/app/smartpiece-learning/id6786677545"
+                  ><svg
+                    class=""
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      stroke="none"
+                      fill="currentColor"
+                      d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+                    /></svg
+                  ><bdi>App Store</bdi></a
                 >
-                  <path
-                    stroke="none"
-                    fill="currentColor"
-                    d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
-                  /></svg
-                ><bdi>App Store</bdi></a
+              </div>
+              <a class="watch" data-demo href="/assets/studio/crew/tavi-he.mp4"
+                ><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M6 3v18l14-9Z" /></svg
+                >צפו במשחק · 8 שניות</a
               >
             </div>
           </div>
         </div>
+        <template
+          ><div
+            class="feature voyage"
+            data-name="קאלום"
+            data-hero="calum"
+            data-clip="/assets/studio/crew/calum-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">קאלום</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">144 ÷ 12</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/calum-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/calum.avif" alt="קאלום"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/calum-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/calum-turn.avif"
+                      alt="קאלום בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">144 ÷ 12</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="ליירה"
+            data-hero="lyra"
+            data-clip="/assets/studio/crew/lyra-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">ליירה</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/lyra-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/lyra.avif" alt="ליירה"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/lyra-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/lyra-turn.avif"
+                      alt="ליירה בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="מק־0"
+            data-hero="mk0"
+            data-clip="/assets/studio/crew/mk0-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">מק־0</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/mk0-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/mk0.avif" alt="מק־0"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/mk0-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/mk0-turn.avif"
+                      alt="מק־0 בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="נרי"
+            data-hero="neri"
+            data-clip="/assets/studio/crew/neri-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">נרי</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">36 ÷ 6</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/neri-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/neri.avif" alt="נרי"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/neri-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/neri-turn.avif"
+                      alt="נרי בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">36 ÷ 6</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="אורן"
+            data-hero="oren"
+            data-clip="/assets/studio/crew/oren-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">אורן</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">45 ÷ 9</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/oren-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/oren.avif" alt="אורן"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/oren-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/oren-turn.avif"
+                      alt="אורן בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">45 ÷ 9</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="בן הברד"
+            data-hero="ben_bard"
+            data-clip="/assets/studio/crew/ben_bard-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">בן הברד</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/ben_bard-lg.avif" />
+                <img
+                  width="360"
+                  height="422"
+                  loading="lazy"
+                  src="/assets/studio/crew/ben_bard.avif"
+                  alt="בן הברד"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/ben_bard-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/ben_bard-turn.avif"
+                      alt="בן הברד בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">20 ÷ 4</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        ><template
+          ><div
+            class="feature voyage"
+            data-name="פיפ"
+            data-hero="pip"
+            data-clip="/assets/studio/crew/pip-he.mp4"
+          >
+            <div class="wrap spread">
+              <div class="intro">
+                <p class="cast-name">פיפ</p>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <p class="hook">פתרו <bdi dir="ltr">144 ÷ 12</bdi>. <span>תקנו את הגשר.</span></p>
+              </div>
+              <picture class="portrait"
+                ><source media="(min-width:761px)" srcset="/assets/studio/crew/pip-lg.avif" />
+                <img width="360" height="422" loading="lazy" src="/assets/studio/crew/pip.avif" alt="פיפ"
+              /></picture>
+              <ol class="frames" aria-label="שלושה רגעים מהמשחק">
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/jumble-lg.avif" />
+                    <img
+                      width="252"
+                      height="168"
+                      loading="lazy"
+                      src="/assets/studio/crew/jumble.avif"
+                      alt="גנרל ג׳אמבל חוסם את המעבר" /></picture
+                  ><span><b aria-hidden="true">01</b>דו־קרב</span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/pip-turn-lg.avif" />
+                    <img
+                      width="252"
+                      height="179"
+                      loading="lazy"
+                      src="/assets/studio/crew/pip-turn.avif"
+                      alt="פיפ בפעולה" /></picture
+                  ><span><b aria-hidden="true">02</b><bdi dir="ltr">144 ÷ 12</bdi></span>
+                </li>
+                <li>
+                  <picture class="still"
+                    ><source media="(min-width:761px)" srcset="/assets/studio/crew/bridge-lg.avif" />
+                    <img
+                      width="252"
+                      height="125"
+                      loading="lazy"
+                      src="/assets/studio/crew/bridge.avif"
+                      alt="רסיס זוהר מעל הגשר שתוקן" /></picture
+                  ><span><b aria-hidden="true">03</b>גשר מתוקן</span>
+                </li>
+              </ol>
+            </div>
+          </div></template
+        >
+        <div class="wrap selector" hidden>
+          <div class="switcher">
+            <button type="button" data-step="-1" aria-label="הדמות הקודמת">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 5 7 7-7 7" />
+              </svg></button
+            ><span class="positions" aria-hidden="true"
+              ><i class="selected"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+            ><button type="button" data-step="1" aria-label="הדמות הבאה">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m9 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+          <span class="announcement" role="status" aria-atomic="true"></span>
+        </div>
       </section>
-      <div class="wrap band journal" id="screens">
-        <section>
-          <h2>יומן המסע למשפחה</h2>
-          <p class="solution"><bdi>20 ÷ 4 = 5</bdi></p>
-          <p>
-            אחרי הקרב פותחים יחד את יומן המסע. בלחיצה על ״לפרטים״ רואים איך לבדוק את התשובה בכפל. ארבע קבוצות
-            של חמש נותנות יחד עשרים.
-          </p>
-          <details>
-            <summary>לדוגמה המוסברת</summary>
-            <a class="screen" href="/assets/studio/details-he.webp"
-              ><img
-                src="/assets/studio/details-he.avif"
-                alt="ביומן המסע בודקים את התשובה בעזרת התרגיל 4 כפול 5 שווה 20."
-                width="1564"
-                height="720"
-                loading="lazy"
-            /></a>
-          </details>
-        </section>
-        <figure>
-          <a class="screen" href="/assets/studio/family-he.webp"
+      <noscript
+        ><nav class="wrap clips" aria-label="צפו במשחק · 8 שניות">
+          צפו במשחק · 8 שניות <a href="/assets/studio/crew/tavi-he.mp4">תבי</a>
+          <a href="/assets/studio/crew/calum-he.mp4">קאלום</a>
+          <a href="/assets/studio/crew/lyra-he.mp4">ליירה</a>
+          <a href="/assets/studio/crew/mk0-he.mp4">מק־0</a> <a href="/assets/studio/crew/neri-he.mp4">נרי</a>
+          <a href="/assets/studio/crew/oren-he.mp4">אורן</a>
+          <a href="/assets/studio/crew/ben_bard-he.mp4">בן הברד</a>
+          <a href="/assets/studio/crew/pip-he.mp4">פיפ</a>
+        </nav></noscript
+      >
+      <div id="screens">
+        <section class="wrap band exercise">
+          <div>
+            <h2>התור של תבי</h2>
+            <p>כמה זה <bdi dir="ltr">20 ÷ 4</bdi>?</p>
+            <p class="options"><bdi dir="ltr">4 · 5 · 16 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/tavi-he-question3.webp"
             ><img
-              src="/assets/studio/family-he.avif"
+              src="/assets/studio/crew/tavi-he-question3.avif"
+              alt="תבי מול גנרל ג׳אמבל. למסך הקרב המלא."
               loading="lazy"
               decoding="async"
               width="1564"
               height="720"
-              alt="יומן המסע מציג את התשובה 5 לתרגיל 20 חלקי 4."
           /></a>
-        </figure>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 5 ב־4, מקבלים בחזרה 20.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/tavi-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/tavi-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 20 חלקי 4."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/tavi-he-family.webp"
+            ><img
+              src="/assets/studio/crew/tavi-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של תבי."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
       </div>
+      <template id="sample-calum"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של קאלום</h2>
+            <p>כמה זה <bdi dir="ltr">144 ÷ 12</bdi>?</p>
+            <p class="options"><bdi dir="ltr">12 · 14 · 11 · 13</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/calum-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/calum-he-question3.avif"
+              alt="קאלום מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">144 ÷ 12 = 12</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 12 ב־12, מקבלים בחזרה 144.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/calum-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/calum-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 144 חלקי 12."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/calum-he-family.webp"
+            ><img
+              src="/assets/studio/crew/calum-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של קאלום."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-lyra"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של ליירה</h2>
+            <p>כמה זה <bdi dir="ltr">20 ÷ 4</bdi>?</p>
+            <p class="options"><bdi dir="ltr">4 · 5 · 16 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/lyra-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/lyra-he-question3.avif"
+              alt="ליירה מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 5 ב־4, מקבלים בחזרה 20.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/lyra-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/lyra-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 20 חלקי 4."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/lyra-he-family.webp"
+            ><img
+              src="/assets/studio/crew/lyra-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של ליירה."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-mk0"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של מק־0</h2>
+            <p>כמה זה <bdi dir="ltr">20 ÷ 4</bdi>?</p>
+            <p class="options"><bdi dir="ltr">6 · 5 · 4 · 16</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/mk0-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/mk0-he-question3.avif"
+              alt="מק־0 מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 5 ב־4, מקבלים בחזרה 20.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/mk0-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/mk0-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 20 חלקי 4."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/mk0-he-family.webp"
+            ><img
+              src="/assets/studio/crew/mk0-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של מק־0."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-neri"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של נרי</h2>
+            <p>כמה זה <bdi dir="ltr">36 ÷ 6</bdi>?</p>
+            <p class="options"><bdi dir="ltr">5 · 6 · 8 · 7</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/neri-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/neri-he-question3.avif"
+              alt="נרי מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">36 ÷ 6 = 6</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 6 ב־6, מקבלים בחזרה 36.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/neri-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/neri-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 36 חלקי 6."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/neri-he-family.webp"
+            ><img
+              src="/assets/studio/crew/neri-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של נרי."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-oren"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של אורן</h2>
+            <p>כמה זה <bdi dir="ltr">45 ÷ 9</bdi>?</p>
+            <p class="options"><bdi dir="ltr">5 · 4 · 6 · 7</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/oren-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/oren-he-question3.avif"
+              alt="אורן מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">45 ÷ 9 = 5</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 5 ב־9, מקבלים בחזרה 45.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/oren-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/oren-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 45 חלקי 9."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/oren-he-family.webp"
+            ><img
+              src="/assets/studio/crew/oren-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של אורן."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-ben_bard"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של בן הברד</h2>
+            <p>כמה זה <bdi dir="ltr">20 ÷ 4</bdi>?</p>
+            <p class="options"><bdi dir="ltr">4 · 5 · 16 · 6</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/ben_bard-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/ben_bard-he-question3.avif"
+              alt="בן הברד מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">20 ÷ 4 = 5</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 5 ב־4, מקבלים בחזרה 20.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/ben_bard-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/ben_bard-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 20 חלקי 4."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/ben_bard-he-family.webp"
+            ><img
+              src="/assets/studio/crew/ben_bard-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של בן הברד."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section></template
+      ><template id="sample-pip"
+        ><section class="wrap band exercise">
+          <div>
+            <h2>התור של פיפ</h2>
+            <p>כמה זה <bdi dir="ltr">144 ÷ 12</bdi>?</p>
+            <p class="options"><bdi dir="ltr">14 · 11 · 13 · 12</bdi></p>
+          </div>
+          <a class="screen" href="/assets/studio/crew/pip-he-question3.webp"
+            ><img
+              src="/assets/studio/crew/pip-he-question3.avif"
+              alt="פיפ מול גנרל ג׳אמבל. למסך הקרב המלא."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a>
+        </section>
+        <section class="wrap band journal">
+          <div>
+            <h2>יומן המסע למשפחה</h2>
+            <p class="solution"><bdi dir="ltr">144 ÷ 12 = 12</bdi></p>
+            <p>בודקים יחד את התשובה בכפל. אם מכפילים 12 ב־12, מקבלים בחזרה 144.</p>
+            <details>
+              <summary>לדוגמה המוסברת</summary>
+              <a class="screen" href="/assets/studio/crew/pip-he-details.webp"
+                ><img
+                  src="/assets/studio/crew/pip-he-details.avif"
+                  alt="ההסבר ביומן לתרגיל 144 חלקי 12."
+                  loading="lazy"
+                  decoding="async"
+                  width="1564"
+                  height="720"
+              /></a>
+            </details>
+          </div>
+          <a class="screen" href="/assets/studio/crew/pip-he-family.webp"
+            ><img
+              src="/assets/studio/crew/pip-he-family.avif"
+              alt="שלוש תשובות נכונות ביומן של פיפ."
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+          /></a></section
+      ></template>
       <section class="wrap band route">
         <div>
           <h2>שישה איים בערפל</h2>
@@ -197,6 +990,12 @@
             alt="מפת ים הסקרנות בתחילת המסע"
         /></a>
       </section>
+      <dialog id="player" aria-labelledby="clip-title">
+        <form method="dialog"><strong id="clip-title">SmartPiece</strong><button>סגירה</button></form>
+        <video controls playsinline preload="none" aria-describedby="clip-info"></video>
+        <p id="clip-info">פותרים תרגיל חילוק, מנצחים את גנרל ג׳אמבל ומתקנים את הגשר.</p>
+        <a hidden data-fallback>פתיחת הסרטון</a>
+      </dialog>
     </main>
     <footer class="wrap foot">
       <a class="brand" dir="ltr" href="https://mesikalabs.com/he/"
@@ -212,5 +1011,7 @@
         ><a href="/privacy/">פרטיות</a><a href="/terms/">תנאים</a>
       </nav>
     </footer>
+    <script defer src="/assets/studio/showcase.js"></script>
+    <script defer src="/assets/studio/cast.js"></script>
   </body>
 </html>

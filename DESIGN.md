@@ -23,9 +23,9 @@ Build the public site as a premium storybook voyage page: parchment, ink, brass,
 
 - Base: deep ink, parchment, brass, warm light, and restrained teal shard accents.
 - Typography: system UI stack for body, Georgia-style serif only for large storybook display moments.
-- Motion budget: none in v1. Keep the site fast and static.
+- Only animate a hero change on visitor input. Respect reduced motion.
 - Image treatment: screenshots remain readable with stable aspect ratios and descriptive alt text.
 
 ## Play the moment
 
-The public landing pages use the shared, repository-local studio.css, with a brass accent, condensed title and a landscape activity from the voyage. Retain the game screen and place the mobile answer detail outside it. The family logbook must illustrate the same question as that locale's battle. Keep the separate pages static and usable without JavaScript. Anton is subset to SMARTPIECE. Hebrew uses Rubik. Check both device classes and both languages before changing the crop or typography.
+Keep studio.css, moment.css and showcase.js in sync with the studio sites. Use the local Anton subset for the title and step numbers, and Rubik for Hebrew. Match the first screen to BrainMarshal's diagonal portrait and three gameplay beats. Keep the original crew art and actual gameplay in separate frames. All eight characters have their own silent 8-second clip, question and family logbook from a single localized run. Only start a video on request. Keep a working static entry page and plain clip links without JavaScript. Check both languages at 390 and 1440 px.

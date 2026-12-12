@@ -33,3 +33,5 @@ GitHub Pages publishes main at the repository root. With .nojekyll the checked-i
 Check /support/, /terms/, /privacy/ and /app-ads.txt. Only the App Store listing with ID 6786677545 is public at the time of this redesign. Closed Android tracks must stay off the public page.
 
 Shared CSS and local font licenses are in assets/studio. Compare the shared studio.css with its counterparts before a family-wide change. The static HTML owns its own navigation. There is no remote include.
+
+Swipe or drag the hero spread on / and /he/. Test the arrow buttons and left/right keys through all eight characters, including wraparound. Check the selected character against the video, exercise and logbook. Confirm Escape pauses playback and restores focus. The static page uses local showcase.js and cast.js for these interactions. With scripting disabled check the store link, all eight direct MP4 links and the native logbook disclosure.
