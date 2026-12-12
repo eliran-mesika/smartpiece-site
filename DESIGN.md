@@ -25,3 +25,7 @@ Build the public site as a premium storybook voyage page: parchment, ink, brass,
 - Typography: system UI stack for body, Georgia-style serif only for large storybook display moments.
 - Motion budget: none in v1. Keep the site fast and static.
 - Image treatment: screenshots remain readable with stable aspect ratios and descriptive alt text.
+
+## Play the moment
+
+The public landing pages use the shared, repository-local studio.css, with a brass accent, condensed title and a landscape activity from the voyage. Retain the game screen and place the mobile answer detail outside it. The family logbook must illustrate the same question as that locale's battle. Keep the separate pages static and usable without JavaScript. Anton is subset to SMARTPIECE. Hebrew uses Rubik. Check both device classes and both languages before changing the crop or typography.

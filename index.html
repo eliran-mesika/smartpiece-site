@@ -1,139 +1,216 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SmartPiece | Educational Pirate RPG</title>
-  <meta name="description" content="SmartPiece is an in-development Godot educational pirate RPG where players restore islands by recovering Shards of Wisdom.">
-  <meta property="og:title" content="SmartPiece | Educational Pirate RPG">
-  <meta property="og:description" content="A Godot-based educational pirate RPG from MesikaLabs, currently in development.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://smartpiece.mesikalabs.com/">
-  <meta property="og:image" content="https://smartpiece.mesikalabs.com/assets/screenshots/world-map.png">
-  <meta property="og:image:alt" content="SmartPiece Godot world map screenshot">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#12303a">
-  <link rel="canonical" href="https://smartpiece.mesikalabs.com/">
-  <link rel="icon" href="assets/app-icon-192.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="assets/site.css">
-</head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <nav class="shell nav" aria-label="Primary navigation">
-      <a class="brand" href="./">
-        <img src="assets/app-icon-192.png" alt="" width="192" height="192">
-        <span>SmartPiece</span>
-      </a>
-      <div class="nav-links">
-        <a href="#screens">Screens</a>
-        <a href="./support/">Support</a>
-        <a href="./privacy/">Privacy</a>
-        <a href="./terms/">Terms</a>
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="/assets/studio/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/studio/question3-en-mobile.avif"
+      media="(max-width:760px)"
+      as="image"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="/assets/studio/studio.css" />
+    <link rel="stylesheet" href="/assets/studio/voyage.css" />
+    <title>SmartPiece | Educational Pirate RPG</title>
+    <meta
+      name="description"
+      content="Battle General Jumble with math, restore six islands and explore worked examples in the family logbook. Play SmartPiece in English or Hebrew on iPhone and iPad."
+    />
+    <meta name="theme-color" content="#081d27" />
+    <link rel="canonical" href="https://smartpiece.mesikalabs.com/" />
+    <link rel="alternate" hreflang="en" href="https://smartpiece.mesikalabs.com/" />
+    <link rel="alternate" hreflang="he" href="https://smartpiece.mesikalabs.com/he/" />
+    <link rel="alternate" hreflang="x-default" href="https://smartpiece.mesikalabs.com/" />
+    <meta property="og:title" content="SmartPiece | Educational Pirate RPG" />
+    <meta
+      property="og:description"
+      content="Battle General Jumble with math, restore six islands and explore worked examples in the family logbook. Play SmartPiece in English or Hebrew on iPhone and iPad."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://smartpiece.mesikalabs.com/" />
+    <meta property="og:image" content="https://smartpiece.mesikalabs.com/assets/studio/question3-en.webp" />
+    <meta property="og:image:alt" content="Lyra faces a division challenge" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/studio/smart.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/assets/app-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "@id": "https://smartpiece.mesikalabs.com/#game",
+        "name": "SmartPiece",
+        "url": "https://smartpiece.mesikalabs.com/",
+        "description": "Battle General Jumble with math, restore six islands and explore worked examples in the family logbook. Play SmartPiece in English or Hebrew on iPhone and iPad.",
+        "inLanguage": ["en", "he"],
+        "gamePlatform": "iOS",
+        "image": "https://smartpiece.mesikalabs.com/assets/studio/question3-en.webp",
+        "publisher": { "@id": "https://mesikalabs.com/#organization" },
+        "installUrl": "https://apps.apple.com/app/id6786677545"
+      }
+    </script>
+  </head>
+  <body data-game="smart">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="top">
+      <div class="bar wrap">
+        <a class="brand" dir="ltr" href="https://mesikalabs.com/"
+          ><svg viewBox="0 0 160 100" aria-hidden="true">
+            <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+            <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+            <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+          >MesikaLabs</a
+        >
+        <nav class="nav" aria-label="Main">
+          <a href="https://mesikalabs.com/#games">Games</a><a class="wide" href="#screens">Gameplay</a
+          ><a class="wide" href="/support/">Support</a
+          ><a class="locale" href="/he/" hreflang="he" lang="he"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" />
+              <path d="M2 12h20" /></svg
+            >עברית</a
+          >
+        </nav>
       </div>
-    </nav>
-  </header>
-
-  <main id="content">
-    <section class="hero">
-      <div class="shell hero-grid">
-        <div>
-          <p class="eyebrow">Godot educational RPG in development</p>
-          <h1>Restore the Sea of Curiosity.</h1>
-          <p>
-            SmartPiece is an original pirate-adventure learning game where Thought Pirates fight the Fog of Forgetting,
-            recover Shards of Wisdom, and bring broken islands back to clarity.
-          </p>
-          <p>
-            The current runtime is Godot 4. The game is still in development, and this site uses real Godot screenshots
-            as current product proof.
-          </p>
-          <div class="actions">
-            <a class="button primary" href="#screens">View Godot screens</a>
-            <a class="button" href="./support/">Contact support</a>
+    </header>
+    <main id="content">
+      <section class="voyage">
+        <div class="wrap deck">
+          <div class="copy">
+            <h1 dir="ltr" lang="en">Smart<span>Piece</span></h1>
+            <p class="pitch">
+              General Jumble stands between Lyra and the broken compass. Solve
+              <bdi class="equation">56 ÷ 8</bdi> to land her next hit.
+            </p>
+          </div>
+          <figure class="challenge">
+            <a class="screen" href="/assets/studio/question3-en.webp"
+              ><img
+                src="/assets/studio/question3-en.avif"
+                srcset="/assets/studio/question3-en-mobile.avif 732w, /assets/studio/question3-en.avif 872w"
+                sizes="(max-width:760px) 90vw, 54vw"
+                fetchpriority="high"
+                width="1564"
+                height="720"
+                alt="Lyra faces General Jumble. Choose 8, 9, 7 or 6 for 56 divided by 8."
+            /></a>
+            <figcaption>
+              <span class="answer-row"
+                >Answer choices<img
+                  width="720"
+                  height="69"
+                  src="/assets/studio/answers-en.webp"
+                  alt="8, 9, 7, 6" /></span
+              ><a href="/assets/studio/question3-en.webp">Open the full game screen</a>
+            </figcaption>
+          </figure>
+          <div class="download">
+            <p class="platform">iPhone &amp; iPad · English and Hebrew</p>
+            <div class="actions">
+              <a
+                class="cta"
+                data-store="ios"
+                aria-label="Download on the App Store"
+                href="https://apps.apple.com/app/id6786677545"
+                ><svg
+                  class=""
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke="none"
+                    fill="currentColor"
+                    d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+                  /></svg
+                ><bdi>App Store</bdi></a
+              >
+            </div>
           </div>
         </div>
-        <figure class="hero-media">
-          <img src="assets/screenshots/world-map.png" alt="SmartPiece Godot world map with islands across the Sea of Curiosity" width="1400" height="787" fetchpriority="high">
+      </section>
+      <div class="wrap band journal" id="screens">
+        <section>
+          <h2>The family logbook</h2>
+          <p class="solution"><bdi>56 ÷ 8 = 7</bdi></p>
+          <p>
+            After the battle, open the logbook together. Tap Details to check the answer by multiplying 8 by
+            7. That brings you back to 56.
+          </p>
+          <details>
+            <summary>See the worked example</summary>
+            <a class="screen" href="/assets/studio/details-en.webp"
+              ><img
+                src="/assets/studio/details-en.avif"
+                alt="The logbook checks division by multiplying 8 by 7 to get 56."
+                width="1564"
+                height="720"
+                loading="lazy"
+            /></a>
+          </details>
+        </section>
+        <figure>
+          <a class="screen" href="/assets/studio/family-en.webp"
+            ><img
+              src="/assets/studio/family-en.avif"
+              loading="lazy"
+              decoding="async"
+              width="1564"
+              height="720"
+              alt="The family logbook shows 56 divided by 8 equals 7."
+          /></a>
         </figure>
       </div>
-    </section>
-
-    <section class="shell section">
-      <h2>Original Learning Adventure</h2>
-      <p class="section-lede">
-        SmartPiece turns learning blocks into story stakes. Calum, Lyra, Ben Bard, and MK-0 travel through a world damaged
-        by lost knowledge, solving challenges to restore islands instead of chasing treasure for its own sake.
-      </p>
-      <div class="proof-grid">
-        <article class="proof-card">
-          <strong>The Great Shattering</strong>
-          <p>The world broke when knowledge lost coherence. The journey is about rebuilding meaning, not collecting gold.</p>
-        </article>
-        <article class="proof-card">
-          <strong>Fog of Forgetting</strong>
-          <p>The fog turns confusion into a visible threat, swallowing islands, memory, language, logic, and confidence.</p>
-        </article>
-        <article class="proof-card">
-          <strong>Shards of Wisdom</strong>
-          <p>Restoration is visible. Every recovered shard reinforces progress, mastery, and curiosity.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell section" id="screens">
-      <h2>Godot Runtime Screens</h2>
-      <p class="section-lede">Current in-development screens from the Godot runtime. They are product evidence, not final store screenshots.</p>
-      <div class="screenshot-grid">
-        <figure class="shot">
-          <img src="assets/screenshots/main-menu.png" alt="SmartPiece Godot main menu screenshot" width="1400" height="787" loading="lazy">
-          <div>Main menu voyage screen</div>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screenshots/hero-select.png" alt="SmartPiece Godot hero selection screen" width="1400" height="787" loading="lazy">
-          <div>Hero select crew screen</div>
-        </figure>
-        <figure class="shot">
-          <img src="assets/screenshots/battle.png" alt="SmartPiece Godot battle question screen" width="1400" height="787" loading="lazy">
-          <div>Battle question loop</div>
-        </figure>
-      </div>
-    </section>
-
-    <section class="shell section">
-      <h2>Support And Policies</h2>
-      <p class="section-lede">SmartPiece is in development. Use these public pages for product questions, privacy, and legal information.</p>
-      <div class="support-grid">
-        <article class="support-card">
-          <h3>Support</h3>
-          <p>Questions about SmartPiece can be sent to <a href="mailto:smartpiece@mesikalabs.com">smartpiece@mesikalabs.com</a>.</p>
-          <p><a href="./support/">Open support</a></p>
-        </article>
-        <article class="support-card">
-          <h3>Privacy</h3>
-          <p>Read the current public privacy posture for the in-development site and future game.</p>
-          <p><a href="./privacy/">Privacy Policy</a></p>
-        </article>
-        <article class="support-card">
-          <h3>Terms</h3>
-          <p>Review public-site terms and development-state boundaries.</p>
-          <p><a href="./terms/">Terms of Use</a></p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <span>SmartPiece by MesikaLabs. In development.</span>
-      <div class="footer-links">
-        <a href="./support/">Support</a>
-        <a href="./privacy/">Privacy</a>
-        <a href="./terms/">Terms</a>
-        <a href="mailto:smartpiece@mesikalabs.com">smartpiece@mesikalabs.com</a>
-      </div>
-    </div>
-  </footer>
-</body>
+      <section class="wrap band route">
+        <div>
+          <h2>Six islands under the fog</h2>
+          <p>
+            Pick one of eight heroes and sail the Sea of Curiosity. Recover Shards of Wisdom to lift the Fog
+            of Forgetting, one island at a time.
+          </p>
+        </div>
+        <a class="screen" href="/assets/studio/map-en.webp"
+          ><img
+            src="/assets/studio/map-en.avif"
+            loading="lazy"
+            decoding="async"
+            width="1564"
+            height="720"
+            alt="Map of the Sea of Curiosity at the start of the voyage"
+        /></a>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <a class="brand" dir="ltr" href="https://mesikalabs.com/"
+        ><svg viewBox="0 0 160 100" aria-hidden="true">
+          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+          <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+        >MesikaLabs</a
+      >
+      <nav aria-label="More links">
+        <a href="https://mesikalabs.com/#games">Games</a><a href="https://mesikalabs.com/#apps">Apps</a
+        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+      </nav>
+    </footer>
+  </body>
 </html>
