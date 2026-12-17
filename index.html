@@ -56,6 +56,7 @@
         "installUrl": "https://apps.apple.com/app/id6786677545"
       }
     </script>
+    <link rel="stylesheet" href="/assets/accessibility.css">
   </head>
   <body data-game="smart">
     <a class="skip" href="#content">Skip to content</a>
@@ -92,7 +93,8 @@
         </nav>
       </div>
     </header>
-    <main id="content">
+    <main id="content" tabindex="-1">
+      <h1 class="site-title">SmartPiece</h1>
       <section class="showcase" id="gameplay" aria-label="Choose your hero in SmartPiece">
         <div
           class="feature voyage"
@@ -103,7 +105,7 @@
           <div class="wrap spread">
             <div class="intro">
               <p class="cast-name">Lyra</p>
-              <h1 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h1>
+              <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
               <p class="hook">Solve <bdi dir="ltr">96 ÷ 8</bdi>. <span>Fix the bridge.</span></p>
             </div>
             <picture class="portrait"
@@ -1004,7 +1006,7 @@
       >
       <nav aria-label="More links">
         <a href="https://mesikalabs.com/#games">Games</a><a href="https://mesikalabs.com/#apps">Apps</a
-        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a> <a class="access-link" href="/accessibility/">Accessibility statement</a>
       </nav>
     </footer>
     <script defer src="/assets/studio/showcase.js"></script>

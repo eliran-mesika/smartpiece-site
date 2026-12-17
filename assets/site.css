@@ -2,7 +2,7 @@
   color-scheme: light;
   --ink: #17130f;
   --ink-soft: #41362b;
-  --muted: #766a5e;
+  --muted: #615447;
   --paper: #fff8e8;
   --paper-2: #f2e3c2;
   --brass: #b8812f;
@@ -27,7 +27,7 @@ body {
   margin: 0;
   background:
     linear-gradient(90deg, rgba(47, 157, 146, 0.08), transparent 26%, rgba(184, 129, 47, 0.08) 74%, transparent),
-    linear-gradient(180deg, #12303a 0%, #2f261c 34%, #f7ecd4 34%, #fffaf0 100%);
+    linear-gradient(180deg, #f7ecd4, #fffaf0);
   color: var(--ink);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   text-rendering: optimizeLegibility;
@@ -68,8 +68,7 @@ a {
 }
 
 .site-header {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 20;
   border-bottom: 1px solid rgba(255, 248, 232, 0.14);
   background: rgba(18, 48, 58, 0.88);

@@ -58,6 +58,7 @@
         "installUrl": "https://apps.apple.com/il/app/smartpiece-learning/id6786677545"
       }
     </script>
+    <link rel="stylesheet" href="/assets/accessibility.css">
   </head>
   <body data-game="smart">
     <a class="skip" href="#content">דילוג לתוכן</a>
@@ -94,7 +95,8 @@
         </nav>
       </div>
     </header>
-    <main id="content">
+    <main id="content" tabindex="-1">
+      <h1 class="site-title">SmartPiece</h1>
       <section class="showcase" id="gameplay" aria-label="בחירת דמות במשחק SmartPiece">
         <div
           class="feature voyage"
@@ -105,7 +107,7 @@
           <div class="wrap spread">
             <div class="intro">
               <p class="cast-name">תבי</p>
-              <h1 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h1>
+              <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
               <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
             </div>
             <picture class="portrait"
@@ -1008,7 +1010,7 @@
       <nav aria-label="קישורים נוספים">
         <a href="https://mesikalabs.com/he/#games">משחקים</a
         ><a href="https://mesikalabs.com/he/#apps">אפליקציות</a><a href="/support/">תמיכה</a
-        ><a href="/privacy/">פרטיות</a><a href="/terms/">תנאים</a>
+        ><a href="/privacy/">פרטיות</a><a href="/terms/">תנאים</a> <a class="access-link" href="/he/accessibility/">הצהרת נגישות</a>
       </nav>
     </footer>
     <script defer src="/assets/studio/showcase.js"></script>
