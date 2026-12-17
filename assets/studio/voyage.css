@@ -93,7 +93,7 @@ body[data-game="smart"] dialog video {
 .journal h2,
 .route h2 {
   font:
-    700 clamp(30px, 3.1vw, 46px)/1.16 Georgia,
+    700 clamp(1.875rem, calc(3.1vw * var(--text-scale, 1)), 2.875rem)/1.16 Georgia,
     Rubik,
     serif;
 }
@@ -101,14 +101,14 @@ body[data-game="smart"] dialog video {
 .journal p,
 .route p {
   line-height: 1.55;
-  font-size: clamp(17px, 1.5vw, 20px);
+  font-size: clamp(1.0625rem, calc(1.5vw * var(--text-scale, 1)), 1.25rem);
   margin-top: 14px;
   max-width: 42ch;
 }
 .exercise .options,
 .journal .solution {
   font:
-    700 clamp(24px, 2.55vw, 40px)/1.2 system-ui,
+    700 clamp(1.5rem, calc(2.55vw * var(--text-scale, 1)), 2.5rem)/1.2 system-ui,
     sans-serif;
   color: var(--accent);
   margin-top: 22px;
@@ -147,4 +147,12 @@ body[data-game="smart"] dialog video {
   .exercise .screen {
     margin-inline: -2%;
   }
+}
+
+/* Leave clearance for all eight positions beside the text and video link. */
+@media (max-width: 370px) {
+  .switcher { inset-inline-start: 75%; }
+}
+@media (min-width: 761px) and (max-width: 959px) {
+  .switcher { inset-inline-start: 50%; }
 }

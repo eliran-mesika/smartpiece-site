@@ -12,10 +12,10 @@
       href="/assets/studio/crew/tavi.avif"
       fetchpriority="high"
     />
-    <link rel="stylesheet" href="/assets/studio/studio.css" />
-    <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
-    <link rel="stylesheet" href="/assets/studio/cast.css" />
-    <link rel="stylesheet" href="/assets/studio/voyage.css?v=2" />
+    <link rel="stylesheet" href="/assets/studio/studio.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/moment.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/cast.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/voyage.css?v=3" />
     <link rel="preload" href="/assets/studio/rubik-he.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/studio/rubik-body.woff2" as="font" type="font/woff2" crossorigin />
     <title>SmartPiece | הרפתקת למידה בים הסקרנות</title>
@@ -58,7 +58,8 @@
         "installUrl": "https://apps.apple.com/il/app/smartpiece-learning/id6786677545"
       }
     </script>
-    <link rel="stylesheet" href="/assets/accessibility.css">
+    <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+    <script defer src="/assets/preferences.js"></script>
   </head>
   <body data-game="smart">
     <a class="skip" href="#content">דילוג לתוכן</a>
@@ -92,7 +93,11 @@
               <path d="M2 12h20" /></svg
             >English</a
           >
-        </nav>
+          <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          נגישות
+        </button>
+      </nav>
       </div>
     </header>
     <main id="content" tabindex="-1">
@@ -107,7 +112,7 @@
           <div class="wrap spread">
             <div class="intro">
               <p class="cast-name">תבי</p>
-              <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+              <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
               <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
             </div>
             <picture class="portrait"
@@ -197,7 +202,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">קאלום</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">144 ÷ 12</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -251,7 +256,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">ליירה</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -305,7 +310,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">מק־0</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -359,7 +364,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">נרי</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">36 ÷ 6</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -413,7 +418,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">אורן</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">45 ÷ 9</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -467,7 +472,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">בן הברד</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">20 ÷ 4</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -526,7 +531,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">פיפ</p>
-                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece">Smart<span>Piece</span></h2>
+                <h2 class="wordmark" lang="en" dir="ltr" aria-label="SmartPiece"><span class="spoken">SmartPiece</span><span aria-hidden="true" class="visual">Smart<span>Piece</span></span></h2>
                 <p class="hook">פתרו <bdi dir="ltr">144 ÷ 12</bdi>. <span>תקנו את הגשר.</span></p>
               </div>
               <picture class="portrait"
@@ -608,6 +613,19 @@
           <span class="announcement" role="status" aria-atomic="true"></span>
         </div>
       </section>
+      <details class="wrap clip-list">
+        <summary>סרטוני משחק ללא קול ותיאורים</summary>
+        <ul>
+          <li><a href="/assets/studio/crew/tavi-he.mp4">תבי</a> — <span><bdi dir="ltr">20 ÷ 4 = 5</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/calum-he.mp4">קאלום</a> — <span><bdi dir="ltr">144 ÷ 12 = 12</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/lyra-he.mp4">ליירה</a> — <span><bdi dir="ltr">20 ÷ 4 = 5</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/mk0-he.mp4">מק־0</a> — <span><bdi dir="ltr">20 ÷ 4 = 5</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/neri-he.mp4">נרי</a> — <span><bdi dir="ltr">36 ÷ 6 = 6</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/oren-he.mp4">אורן</a> — <span><bdi dir="ltr">45 ÷ 9 = 5</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/ben_bard-he.mp4">בן הברד</a> — <span><bdi dir="ltr">20 ÷ 4 = 5</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+          <li><a href="/assets/studio/crew/pip-he.mp4">פיפ</a> — <span><bdi dir="ltr">144 ÷ 12 = 12</bdi> — פתרון התרגיל מביס את גנרל ג׳אמבל ומאפשר לתקן את הגשר.</span></li>
+        </ul>
+      </details>
       <noscript
         ><nav class="wrap clips" aria-label="צפו במשחק · 8 שניות">
           צפו במשחק · 8 שניות <a href="/assets/studio/crew/tavi-he.mp4">תבי</a>
@@ -992,9 +1010,9 @@
             alt="מפת ים הסקרנות בתחילת המסע"
         /></a>
       </section>
-      <dialog id="player" aria-labelledby="clip-title">
+      <dialog id="player" aria-labelledby="clip-title" aria-describedby="clip-info">
         <form method="dialog"><strong id="clip-title">SmartPiece</strong><button>סגירה</button></form>
-        <video controls playsinline preload="none" aria-describedby="clip-info"></video>
+        <video aria-labelledby="clip-title" controls playsinline preload="none" aria-describedby="clip-info"></video>
         <p id="clip-info">פותרים תרגיל חילוק, מנצחים את גנרל ג׳אמבל ומתקנים את הגשר.</p>
         <a hidden data-fallback>פתיחת הסרטון</a>
       </dialog>
@@ -1013,7 +1031,7 @@
         ><a href="/privacy/">פרטיות</a><a href="/terms/">תנאים</a> <a class="access-link" href="/he/accessibility/">הצהרת נגישות</a>
       </nav>
     </footer>
-    <script defer src="/assets/studio/showcase.js"></script>
-    <script defer src="/assets/studio/cast.js"></script>
+    <script defer src="/assets/studio/showcase.js?v=3"></script>
+    <script defer src="/assets/studio/cast.js?v=3"></script>
   </body>
 </html>

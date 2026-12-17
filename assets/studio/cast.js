@@ -26,15 +26,11 @@
     if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     player.querySelector("#clip-title").textContent = trigger.closest(".feature").dataset.name;
-    const summary = player.querySelector("#clip-info");
-    const solution = screens.querySelector(".solution bdi");
-    if (solution) {
-      summary.replaceChildren(
-        solution.cloneNode(true),
-        document.documentElement.lang === "he"
-          ? " — פותרים את התרגיל, מנצחים את גנרל ג׳אמבל ומתקנים את הגשר. סרטון ללא קול."
-          : " — Solve the division problem to defeat General Jumble and restore the bridge. Silent gameplay.",
-      );
+    const description = document.querySelector('.clip-list a[href="' + trigger.getAttribute("href") + '"]');
+    const summary = document.getElementById(video.getAttribute("aria-describedby"));
+    if (description) {
+      player.querySelector("#clip-title").textContent = description.textContent;
+      summary.replaceChildren(description.nextElementSibling.cloneNode(true));
     }
     fallback.href = trigger.href;
     player.showModal();
