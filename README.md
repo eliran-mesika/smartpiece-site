@@ -4,8 +4,6 @@ Static public site for `smartpiece.mesikalabs.com`.
 
 This repo is intentionally separate from the SmartPiece game repo.
 
-The Godot runtime is maintained separately in eliran-mesika/SmartPiece.
-
 ## Files
 
 - `index.html`
